@@ -497,8 +497,22 @@
             },
             {
               "group": "capturePosition",
+              "direction": "down",
+              "partner": "QuickTime.UserData.GPSCoordinates",
+              "heuristic": "H1",
+              "citation": "First locationShot GPS (H1) to Keys location.ISO6709 and UserData GPSCoordinates"
+            },
+            {
+              "group": "capturePosition",
               "direction": "up",
               "partner": "Exif.GPSInfo.GPSLatitude",
+              "heuristic": "H10",
+              "citation": "EXIF GPS IFD combined with latitude/longitude refs (H10); extra GPS tags remain unmapped (H20)"
+            },
+            {
+              "group": "capturePosition",
+              "direction": "up",
+              "partner": "Exif.GPSInfo.GPSLongitude",
               "heuristic": "H10",
               "citation": "EXIF GPS IFD combined with latitude/longitude refs (H10); extra GPS tags remain unmapped (H20)"
             },
@@ -508,6 +522,13 @@
               "partner": "QuickTime.Keys.location.ISO6709",
               "heuristic": "H11",
               "citation": "Apple QuickTime Keys location.ISO6709; H18 role 0 or absent only"
+            },
+            {
+              "group": "capturePosition",
+              "direction": "up",
+              "partner": "ExifTool.UserData.LocationInformation",
+              "heuristic": "H18",
+              "citation": "QuickTime UserData loci / LocationInformation; its own shooting role only, independent of Keys"
             },
             {
               "group": "capturePosition",
@@ -754,8 +775,22 @@
           },
           {
             "group": "capturePosition",
+            "direction": "down",
+            "partner": "QuickTime.UserData.GPSCoordinates",
+            "heuristic": "H1",
+            "citation": "First locationShot GPS (H1) to Keys location.ISO6709 and UserData GPSCoordinates"
+          },
+          {
+            "group": "capturePosition",
             "direction": "up",
             "partner": "Exif.GPSInfo.GPSLatitude",
+            "heuristic": "H10",
+            "citation": "EXIF GPS IFD combined with latitude/longitude refs (H10); extra GPS tags remain unmapped (H20)"
+          },
+          {
+            "group": "capturePosition",
+            "direction": "up",
+            "partner": "Exif.GPSInfo.GPSLongitude",
             "heuristic": "H10",
             "citation": "EXIF GPS IFD combined with latitude/longitude refs (H10); extra GPS tags remain unmapped (H20)"
           },
@@ -765,6 +800,13 @@
             "partner": "QuickTime.Keys.location.ISO6709",
             "heuristic": "H11",
             "citation": "Apple QuickTime Keys location.ISO6709; H18 role 0 or absent only"
+          },
+          {
+            "group": "capturePosition",
+            "direction": "up",
+            "partner": "ExifTool.UserData.LocationInformation",
+            "heuristic": "H18",
+            "citation": "QuickTime UserData loci / LocationInformation; its own shooting role only, independent of Keys"
           },
           {
             "group": "capturePosition",

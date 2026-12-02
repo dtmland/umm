@@ -3,9 +3,9 @@
 `umm` reads and writes media metadata using libumm's canonical model (IPTC
 Photo, IPTC Video Metadata Hub, EXIF). It does not invent tag names. Point
 property semantics at
-[libumm's user guide](https://github.com/dtmland/libumm/blob/v0.1.2/docs/user/guide.md)
+[libumm's user guide](https://github.com/dtmland/libumm/blob/v0.3.0/docs/user/guide.md)
 and the
-[property reference](https://github.com/dtmland/libumm/blob/v0.1.2/docs/user/properties/README.md);
+[property reference](https://github.com/dtmland/libumm/blob/v0.3.0/docs/user/properties/README.md);
 this page is the CLI path from install to a first write.
 
 ## Install

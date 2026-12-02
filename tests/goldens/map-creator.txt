@@ -16,6 +16,8 @@ REPRESENTATIONS
 CASTS
   creatorImageCreator  side  iptc.photo.imageCreator.imageCreatorName  H4
   creatorImageCreator  side  iptc.photo.imageCreator.imageCreatorName  H4
+  pngText  up  ExifTool.PNG.Author  H5
+  windowsXP  up  Exif.Image.XPAuthor  H5
 CROSS-MEDIA
   accessor                  creator
   tier                      2
@@ -34,4 +36,4 @@ CROSS-MEDIA
     quicktime  com.apple.quicktime.artist com.apple.quicktime.author com.apple.quicktime.director  rank 3  write
     ebucore  creator/role for creators OR contributor/role for creators and ebucore entity structure for more granularity  rank 4  write
   CASTS
-    (none)
+    quickTimeUserData  up  QuickTime.UserData.Artist  H8
