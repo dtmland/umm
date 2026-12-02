@@ -38,10 +38,14 @@ Typical sequence:
 1. Complete the bump on `main` with green CI.
 2. Confirm `THIRD-PARTY-NOTICES.md` / `tools/build/corresponding-source.json`
    still match the pinned libumm (`tools/build/libumm.env`).
-3. Tag `vX.Y.Z` matching the CMake project version exactly (example: version
+3. Before tagging, confirm `python3 tools/build/generate_release_notes.py
+   --version-only` prints the version you intend to tag. If you pushed a tag
+   before bumping, delete and re-create it on the bumped commit
+   (`git push --delete origin vX.Y.Z`, then re-tag and push).
+4. Tag `vX.Y.Z` matching the CMake project version exactly (example: version
    `0.2.0` → `v0.2.0`) and push the tag. The release workflow fails if they
    disagree. Do not use `*-latest` runners.
-4. A `workflow_dispatch` run is a **dry-run**: it builds artifacts and
+5. A `workflow_dispatch` run is a **dry-run**: it builds artifacts and
    `SHA256SUMS` but does **not** create a GitHub release.
 
 ## Expected artifact names
